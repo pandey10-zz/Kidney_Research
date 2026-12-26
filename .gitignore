@@ -1,0 +1,9 @@
+# Editor settings
+.vscode/
+
+# Python leftovers
+__pycache__/
+.venv/
+
+# Made by fix_labels.py, so it can always be recreated
+ckd_fixed.csv

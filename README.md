@@ -21,6 +21,11 @@ This makes the data inaccurate, because people with no kidney score are counted 
 
 I think that people without diabetes are least likely to know they have kidney disease. Kidney disease often has no symptoms early on, so people usually find out from a test. Doctors are supposed to check the kidneys of people with diabetes regularly, but someone without it may never be tested.
 
+### Age and income (written before looking at the results)
+
+- **Age:** I think younger adults are less likely to know, because they do less checkups.
+- **Income:** I think people with lower incomes are less likely to know, because they do not have the budget for resources and healthcare.
+
 ## Results
 
 Out of 1,050 adults with signs of kidney disease, 86% said a doctor had never told them they had weak or failing kidneys.
